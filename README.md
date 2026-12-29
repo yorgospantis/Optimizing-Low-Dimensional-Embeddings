@@ -3,11 +3,11 @@
 
 **Yorgos Pantis<sup>1,2</sup>, Nikos Tsikouras<sup>1,2</sup>, Vasileios Nakos<sup>1,2</sup>, Christos Tzamos<sup>1,2</sup>**
 
-<sup>1</sup> National and Kapodistrian University of Athens, Greece<br>
-<sup>2</sup> Archimedes, Athena Research Center, Greece
+<sup>1</sup>National and Kapodistrian University of Athens, Greece<br>
+<sup>2</sup>Archimedes, Athena Research Center, Greece<br>
 
-![arXiv coming soon](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?logo=arxiv&logoColor=white)
-[MIT License](LICENSE)
+[![arXiv coming soon](https://img.shields.io/badge/arXiv-coming%20soon-red?logo=arxiv&logoColor=white)](#citation)
+[![License](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
 
 </div>
 
