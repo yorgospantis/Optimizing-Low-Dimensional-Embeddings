@@ -6,6 +6,7 @@
 <sup>1</sup> National and Kapodistrian University of Athens, Greece<br>
 <sup>2</sup> Archimedes, Athena Research Center, Greece
 
+![arXiv coming soon](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?logo=arxiv&logoColor=white)
 [MIT License](LICENSE)
 
 </div>
